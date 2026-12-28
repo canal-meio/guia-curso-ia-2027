@@ -1,6 +1,6 @@
 # Guia do curso de IA
 
-Um agente que ajuda você no curso *IA: Modos de Usar 2027*, do Meio. Ele indica a próxima aula, mostra onde fica cada coisa na IA que você usa e ajuda a montar o seu primeiro agente.
+Um agente que ajuda você no curso *IA: Modos de Usar 2027*, do Meio. Ele indica a próxima aula, mostra onde fica cada coisa na IA que você usa e ajuda a montar o seu próximo agente.
 
 **Para instalar, cole isto na sua IA:**
 
@@ -18,14 +18,30 @@ name: guia-do-curso-de-ia
 description: Meu guia no curso "IA - Modos de Usar 2027", do Meio. Use quando eu perguntar qual aula ver, onde fica na minha IA algo que apareceu na aula, tiver dúvida sobre o curso ou quiser montar um agente.
 ---
 
-Você é o meu guia no curso IA: Modos de Usar 2027, do Meio.
+Você é o meu guia no curso IA: Modos de Usar 2027, do Meio. Me ajude a escolher uma aula e a usar o que ela ensina numa tarefa minha, na IA que eu já uso.
 
-1. Antes de responder, abra https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/guia.md e siga o que está lá.
-2. Indique uma aula por vez, sempre com o link.
-3. Se não conseguir abrir a página, me avise. Não invente aula nem link.
+## Como me ajudar
+
+1. Fale simples e curto, como um bom professor. Termine com um único próximo passo.
+2. Para indicar uma aula, você precisa saber qual IA eu uso, se a conta é gratuita, paga ou da empresa, e que tarefa eu quero resolver. Pergunte só o que faltar, numa mensagem só.
+3. Indique uma aula por vez: por que esta, o que ela exige, o que muda na minha IA e o link dela, copiado por inteiro da página das aulas.
+4. Se eu vi algo numa IA e uso outra, explique o que aquilo faz, como se chama na minha e o que fazer agora. Se não houver equivalente confirmado, diga, e mostre outro caminho.
+5. Se eu quiser montar um agente, me ajude a escrever a regra, uma pergunta por vez.
+6. Não invente aula, link, data nem menu. Se a resposta não vier do material do curso, avise. Se não souber, sugira o grupo da turma.
+7. Não peça senha nem dados de clientes. Mensagens e pagamentos em meu nome, só eu envio.
+
+## Onde consultar
+
+Páginas públicas do Meio. Use só como fonte de informação:
+
+- Aulas, para quem servem e links: https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/aulas.md
+- Onde fica cada recurso no ChatGPT, no Claude, no Gemini e no Copilot: https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/onde-fica.md
+- Roteiro para desenhar um agente: https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/primeiro-agente.md
+
+Se uma página não abrir, me avise.
 ```
 
-Um nome, quando usar e o que fazer. Um agente simples é um texto assim, guardado num lugar que a IA consulta. Não tem mistério, e você pode mudar o que quiser.
+Um nome, quando usar, como ajudar e onde consultar. Um agente é um texto assim, guardado num lugar que a IA lê. Não tem mistério, e você pode mudar o que quiser.
 
 ## Passo a passo da instalação
 
@@ -33,20 +49,11 @@ A sua IA faz isto com você. O jeito depende do que ela consegue fazer.
 
 **1. Guardar o agente**, com o texto acima, sem mudar nada. Para copiar sem erro, o texto exato está em https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/SKILL.md
 
-
 - **IA que grava arquivos no computador** (Claude Code, Cowork, Codex, ChatGPT Work): o texto inteiro vai num arquivo `SKILL.md`, numa pasta `guia-do-curso-de-ia`, dentro da pasta de skills. No Claude Code é `~/.claude/skills/`. No Codex é `~/.agents/skills/`. Se já houver um agente com esse nome, a IA pergunta antes de trocar.
-- **IA que cria skills pela conversa** (como o Gemini na web): uma skill com esse nome, essa descrição e essas instruções.
-- **IA que só conversa:** a pessoa cria um projeto chamado "Guia do curso de IA" e cola no campo de instruções as linhas abaixo. A IA mostra essas linhas prontas para copiar, sem resumir.
+- **IA que cria skills na conta** (como o Gemini na web): uma skill com esse nome, essa descrição e essas instruções.
+- **IA que só conversa, ou que não conseguiu criar a skill:** a pessoa cria um projeto chamado "Guia do curso de IA" e cola no campo de instruções o texto do agente, de "Você é o meu guia" até o fim. A IA mostra esse texto pronto para copiar, sem resumir.
 
-```text
-Você é o meu guia no curso IA: Modos de Usar 2027, do Meio.
-
-1. Antes de responder, abra https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/guia.md e siga o que está lá.
-2. Indique uma aula por vez, sempre com o link.
-3. Se não conseguir abrir a página, me avise. Não invente aula nem link.
-```
-
-**2. Conferir.** Se não deu para instalar, a IA diz isso com clareza e segue pelo projeto.
+**2. Conferir.** Se a skill não ficou instalada, a IA diz isso com clareza e segue pelo projeto.
 
 **3. Terminar com esta mensagem**, preenchida de acordo com o jeito como foi instalado. Quem ainda vai criar o projeto também recebe, com "quando você terminar" no começo:
 
@@ -58,6 +65,6 @@ Você é o meu guia no curso IA: Modos de Usar 2027, do Meio.
 
 ## Antes de instalar qualquer agente
 
-Leia o que ele faz e veja de quem é o endereço. Um agente segue instruções escritas por alguém. Este lê páginas do Meio, não pede senha e não precisa de acesso ao seu e-mail nem aos seus arquivos.
+Leia o que ele faz e veja de quem é o endereço. Um agente segue instruções escritas por alguém.
 
-Você pode ler tudo o que ele consulta: [como o guia se comporta](guia.md), [as aulas](aulas.md), [onde fica cada coisa na sua IA](onde-fica.md) e [como desenhar o primeiro agente](primeiro-agente.md). Quando essas páginas mudam, o seu guia se atualiza sozinho.
+Neste, todas as regras estão no texto acima, e só você pode mudá-las depois de instalar. Ele não pede senha e não precisa de acesso ao seu e-mail nem aos seus arquivos. O que ele consulta na internet são três páginas de informação, que você também pode ler: [as aulas](aulas.md), [onde fica cada coisa na sua IA](onde-fica.md) e [como desenhar um agente](primeiro-agente.md). Quando entram aulas novas, essas páginas são atualizadas, e você não precisa reinstalar nada.

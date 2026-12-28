@@ -2,7 +2,7 @@
 
 Baseado na aula *Agentes: a IA que faz por você*, com Pedro Doria. Um agente, aqui, é uma tarefa sua que a IA faz seguindo uma regra escrita por você. Não precisa de código.
 
-Conduza uma pergunta por vez. Se a pessoa já respondeu, pule.
+O roteiro rende mais com uma pergunta por vez.
 
 ## 1. A tarefa serve?
 
@@ -27,7 +27,7 @@ Se falhar em alguma, não force. Ajude a escolher um pedaço menor ou outra tare
 
 ## 3. Escreva a regra
 
-Entregue um texto pronto para copiar, com as palavras da pessoa:
+Um modelo, para preencher com as suas palavras:
 
 ```text
 Olhe [entrada: de onde ler e o que ignorar].
@@ -52,7 +52,7 @@ No fim, diga o que mudou e o que ficou para eu olhar.
 
 ## Se o agente saiu ruim
 
-Peça à pessoa a instrução que ela usou e um resultado errado. As causas mais comuns:
+Olhe a instrução usada e um resultado errado, lado a lado. As causas mais comuns:
 
 - **Tarefa grande demais:** corte para um passo só.
 - **Entrada bagunçada:** defina a pasta, o marcador ou o código.

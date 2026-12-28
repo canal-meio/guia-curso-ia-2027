@@ -11,7 +11,7 @@ Página do curso: https://cursos.canalmeio.com.br/p/products/ia-modos-de-usar-20
 
 ## Escolha rápida
 
-| A pessoa diz | Indique |
+| Se você pensa | A aula é |
 |---|---|
 | "Não sei por onde começar", nunca viu nada | *Antes de usar* |
 | "Quero que a IA faça a tarefa por mim", "faço isso toda semana" | *Agentes: a IA que faz por você* |
@@ -89,7 +89,7 @@ Página do curso: https://cursos.canalmeio.com.br/p/products/ia-modos-de-usar-20
 ### Como conferir
 - **Professor:** Pedro Doria
 - **Para quê:** quando você não sabe julgar a resposta, julgue o processo. É assim que um jornalista confere a IA.
-- **Bom saber:** entrou na plataforma em 23 de dezembro, depois das outras. Este guia ainda não tem o resumo detalhado: não descreva o conteúdo além da frase acima.
+- **Bom saber:** entrou na plataforma em 23 de dezembro, depois das outras. O resumo detalhado ainda não está pronto. Por enquanto, o que se sabe dela é a frase acima.
 - **Link:** https://cursos.canalmeio.com.br/p/courses/ia-modos-de-usar-2027/3801407-como-conferir-pedro-doria/12555364-1-aula
 
 ### IA para gestão

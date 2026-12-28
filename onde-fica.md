@@ -1,6 +1,6 @@
 # Onde fica cada coisa na sua IA
 
-Conferido nas páginas de ajuda em 28 de dezembro de 2026, para contas pessoais. Os menus mudam e podem aparecer em português ou inglês. **Se não bater com a tela, vale a tela.** Onde está "não confirmado", diga isso à pessoa e não invente o caminho.
+Conferido nas páginas de ajuda em 28 de dezembro de 2026, para contas pessoais. Os menus mudam e podem aparecer em português ou inglês. **Se não bater com a tela, vale a tela.** "Não confirmado" quer dizer que a página de ajuda da ferramenta não esclarece.
 
 ## A mesma ideia, quatro nomes
 
@@ -15,7 +15,7 @@ Conferido nas páginas de ajuda em 28 de dezembro de 2026, para contas pessoais.
 
 Na conta da empresa, os nomes são parecidos, mas quem libera cada recurso é a TI.
 
-GPTs personalizados e Gems saíram das contas pessoais em dezembro de 2026. Se a pessoa falar deles, o caminho hoje é projeto, notebook ou skill.
+GPTs personalizados e Gems saíram das contas pessoais em dezembro de 2026. O caminho hoje é projeto, notebook ou skill.
 
 ## Apareceu no Claude: o que é, e na sua IA
 
