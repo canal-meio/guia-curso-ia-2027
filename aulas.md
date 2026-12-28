@@ -14,7 +14,7 @@ Página do curso: https://cursos.canalmeio.com.br/p/products/ia-modos-de-usar-20
 | A pessoa diz | Indique |
 |---|---|
 | "Não sei por onde começar", nunca viu nada | *Antes de usar* |
-| "Quero que a IA faça a tarefa por mim" | *Agentes: a IA que faz por você* |
+| "Quero que a IA faça a tarefa por mim", "faço isso toda semana" | *Agentes: a IA que faz por você* |
 | "Preciso de uma apresentação" | *Apresentações com IA* |
 | "Quero um site ou uma página" | *Sua página no ar* |
 | "Escrevo, edito, produzo conteúdo" | *A IA no trabalho criativo* |
