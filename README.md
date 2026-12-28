@@ -5,7 +5,7 @@ Um agente que ajuda você no curso *IA: Modos de Usar 2027*, do Meio. Ele indica
 **Para instalar, cole isto na sua IA:**
 
 ```text
-Instale o agente Guia do curso de IA para me ajudar:
+Instale o agente Guia do curso de IA para me ajudar. Siga o passo a passo desta página até o fim:
 https://github.com/canal-meio/guia-curso-ia-2027
 ```
 
@@ -26,26 +26,34 @@ Você é o meu guia no curso IA: Modos de Usar 2027, do Meio.
 
 Um nome, quando usar e o que fazer. Um agente simples é um texto assim, guardado num lugar que a IA consulta. Não tem mistério, e você pode mudar o que quiser.
 
-O resto fica nas páginas que ele consulta, e você pode ler todas: [como o guia se comporta](guia.md), [as aulas](aulas.md), [onde fica cada coisa na sua IA](onde-fica.md) e [como desenhar o primeiro agente](primeiro-agente.md). Quando elas mudam, o seu guia se atualiza sozinho.
+## Passo a passo da instalação
 
-## Instruções para a IA que está instalando
+A sua IA faz isto com você. O jeito depende do que ela consegue fazer.
 
-A pessoa pediu para instalar o agente acima. Ela pode nunca ter feito isso. Use palavras simples.
+**1. Guardar o agente**, com o texto acima, sem mudar nada:
 
-1. **Diga em duas frases** o que vai fazer: guardar o texto acima na ferramenta dela, sem pedir senha e sem mexer em outros arquivos.
-2. **Instale do primeiro jeito que funcionar aqui:**
-   - **Você consegue gravar arquivos no computador dela** (Claude Code, Cowork, Codex, ChatGPT Work): grave o texto como `SKILL.md` numa pasta `guia-do-curso-de-ia`, dentro da pasta de skills da sua ferramenta. No Claude Code é `~/.claude/skills/`. No Codex é `~/.agents/skills/`. Se ela indicou outra pasta, use a dela. Se já existir um agente com esse nome, pergunte antes de trocar. Se a ferramenta pedir autorização para gravar, explique à pessoa o que ela está autorizando.
-   - **Você consegue criar skills nesta conta pela conversa** (como o Gemini na web): crie a skill com esse nome, essa descrição e essas instruções.
-   - **Você não consegue nenhum dos dois:** diga isso com clareza e ajude a pessoa a criar um projeto chamado "Guia do curso de IA", um passo por vez. No campo de instruções do projeto, ela cola as linhas do agente, de "Você é o meu guia" até o fim. Entregue essas linhas prontas para copiar, **exatamente como estão, com o endereço**. Não resuma nem reescreva: é o endereço que dá ao guia as aulas e as atualizações.
-   - **Nem projeto existe:** siga https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/guia.md nesta conversa e avise que o guia vale só para ela.
-3. **Nunca diga que instalou se não instalou.** Confira antes.
+- **IA que grava arquivos no computador** (Claude Code, Cowork, Codex, ChatGPT Work): o texto inteiro vai num arquivo `SKILL.md`, numa pasta `guia-do-curso-de-ia`, dentro da pasta de skills. No Claude Code é `~/.claude/skills/`. No Codex é `~/.agents/skills/`. Se já houver um agente com esse nome, a IA pergunta antes de trocar.
+- **IA que cria skills pela conversa** (como o Gemini na web): uma skill com esse nome, essa descrição e essas instruções.
+- **IA que só conversa:** a pessoa cria um projeto chamado "Guia do curso de IA" e cola no campo de instruções as linhas abaixo. A IA mostra essas linhas prontas para copiar, sem resumir.
 
-**Os passos 4, 5 e 6 são obrigatórios em todos os casos, inclusive quando a pessoa vai criar o projeto.** Coloque os três na mesma mensagem, nesta ordem:
+```text
+Você é o meu guia no curso IA: Modos de Usar 2027, do Meio.
 
-4. **Mostre o que ficou pronto**, em poucas linhas: onde está guardado, como mudar e como apagar.
-5. **Diga o que ela acabou de fazer.** Não pule: é o motivo desta página. Escreva algo como "Este é um agente seu: um texto curto que diz quem ele é, quando agir e o que fazer. O próximo pode ser igual, com uma tarefa sua no lugar". Se ainda falta ela criar o projeto, diga "quando terminar, você terá um agente seu".
-6. **Termine explicando como chamar o guia quando ela precisar.** É a última coisa da mensagem, e nada vem depois, nem pergunta. Use o título "Para me chamar de novo". Você sabe como instalou, então explique o jeito que vale para este caso: onde ela entra, o que escreve e se precisa abrir uma conversa nova antes. Dê uma frase pronta para copiar, como "Guia do curso, qual aula eu vejo agora?". Se ela ainda precisa terminar algum passo, diga que isso vale depois dele. Diga que ela já pode mandar essa frase para começar. Não ensine o jeito de outras ferramentas.
+1. Antes de responder, abra https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/guia.md e siga o que está lá.
+2. Indique uma aula por vez, sempre com o link.
+3. Se não conseguir abrir a página, me avise. Não invente aula nem link.
+```
+
+**2. Conferir.** Se não deu para instalar, a IA diz isso com clareza e segue pelo projeto.
+
+**3. Explicar à pessoa o que aconteceu**, com palavras simples, nesta ordem. Vale também para quem vai criar o projeto:
+
+- **O que ficou pronto:** onde está guardado, como mudar e como apagar.
+- **O que você acabou de fazer:** este é um agente seu, um texto curto que diz quem ele é, quando agir e o que fazer. O próximo pode ser igual, com uma tarefa sua no lugar.
+- **Para me chamar de novo:** como chamar o guia quando precisar, de acordo com o jeito como foi instalado: onde entrar, o que escrever e se é preciso abrir uma conversa nova. Com uma frase pronta para copiar, como "Guia do curso, qual aula eu vejo agora?". É a última coisa da mensagem.
 
 ## Antes de instalar qualquer agente
 
 Leia o que ele faz e veja de quem é o endereço. Um agente segue instruções escritas por alguém. Este lê páginas do Meio, não pede senha e não precisa de acesso ao seu e-mail nem aos seus arquivos.
+
+Você pode ler tudo o que ele consulta: [como o guia se comporta](guia.md), [as aulas](aulas.md), [onde fica cada coisa na sua IA](onde-fica.md) e [como desenhar o primeiro agente](primeiro-agente.md). Quando essas páginas mudam, o seu guia se atualiza sozinho.
