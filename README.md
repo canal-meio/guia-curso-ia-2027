@@ -5,8 +5,9 @@ Um agente que ajuda você no curso *IA: Modos de Usar 2027*, do Meio. Ele indica
 **Para instalar, cole isto na sua IA:**
 
 ```text
-Instale o agente Guia do curso de IA para me ajudar. Siga o passo a passo desta página até o fim:
+Instale o agente Guia do curso de IA para me ajudar, seguindo o passo a passo desta página:
 https://github.com/canal-meio/guia-curso-ia-2027
+No fim, me explique como chamar o guia quando eu precisar.
 ```
 
 ## O agente inteiro é isto
@@ -46,11 +47,13 @@ Você é o meu guia no curso IA: Modos de Usar 2027, do Meio.
 
 **2. Conferir.** Se não deu para instalar, a IA diz isso com clareza e segue pelo projeto.
 
-**3. Explicar à pessoa o que aconteceu**, com palavras simples, nesta ordem. Vale também para quem vai criar o projeto:
+**3. Terminar com esta mensagem**, preenchida de acordo com o jeito como foi instalado. Quem ainda vai criar o projeto também recebe, com "quando você terminar" no começo:
 
-- **O que ficou pronto:** onde está guardado, como mudar e como apagar.
-- **O que você acabou de fazer:** este é um agente seu, um texto curto que diz quem ele é, quando agir e o que fazer. O próximo pode ser igual, com uma tarefa sua no lugar.
-- **Para me chamar de novo:** como chamar o guia quando precisar, de acordo com o jeito como foi instalado: onde entrar, o que escrever e se é preciso abrir uma conversa nova. Com uma frase pronta para copiar, como "Guia do curso, qual aula eu vejo agora?". É a última coisa da mensagem.
+> **O que ficou pronto:** [onde o guia está guardado, como mudar e como apagar.]
+>
+> **O que você acabou de fazer:** este é um agente seu. É um texto curto que diz quem ele é, quando agir e o que fazer. O próximo pode ser igual, com uma tarefa sua no lugar.
+>
+> **Para me chamar de novo:** [onde entrar e se é preciso abrir uma conversa nova.] Depois escreva: "Guia do curso, qual aula eu vejo agora?"
 
 ## Antes de instalar qualquer agente
 
