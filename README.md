@@ -31,7 +31,8 @@ Um nome, quando usar e o que fazer. Um agente simples é um texto assim, guardad
 
 A sua IA faz isto com você. O jeito depende do que ela consegue fazer.
 
-**1. Guardar o agente**, com o texto acima, sem mudar nada:
+**1. Guardar o agente**, com o texto acima, sem mudar nada. Para copiar sem erro, o texto exato está em https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/SKILL.md
+
 
 - **IA que grava arquivos no computador** (Claude Code, Cowork, Codex, ChatGPT Work): o texto inteiro vai num arquivo `SKILL.md`, numa pasta `guia-do-curso-de-ia`, dentro da pasta de skills. No Claude Code é `~/.claude/skills/`. No Codex é `~/.agents/skills/`. Se já houver um agente com esse nome, a IA pergunta antes de trocar.
 - **IA que cria skills pela conversa** (como o Gemini na web): uma skill com esse nome, essa descrição e essas instruções.
