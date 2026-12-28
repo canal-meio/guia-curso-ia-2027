@@ -2,13 +2,25 @@
 
 Um agente que ajuda você no curso *IA: Modos de Usar 2027*, do Meio. Ele indica a próxima aula, mostra onde fica cada coisa na IA que você usa e ajuda a montar o seu próximo agente.
 
-**Para instalar, cole isto na sua IA:**
+**Para instalar, cole isto na sua IA** (no Gemini é diferente: [veja os três passos](#no-gemini)):
 
 ```text
 Instale o agente Guia do curso de IA para me ajudar, seguindo o passo a passo desta página:
 https://github.com/canal-meio/guia-curso-ia-2027
 No fim, me explique como chamar o guia quando eu precisar.
 ```
+
+## No Gemini
+
+O Gemini não abre links colados na conversa. Nele, você mesmo envia o arquivo do agente, pelo computador:
+
+1. [Baixe o agente para o Gemini](https://github.com/canal-meio/guia-curso-ia-2027/raw/main/guia-do-curso-gemini.zip). Se o seu computador abrir o arquivo e virar uma pasta, tudo bem: envie a pasta.
+2. Em [gemini.google.com](https://gemini.google.com), clique em **Personalizar > Habilidades > Criar > Fazer upload** e escolha o que você baixou. Se não achar "Personalizar", clique antes em "Mais".
+3. Leia o que o agente faz e clique em **Criar**. Pronto, este é um agente seu.
+
+**Para chamar o guia:** numa conversa, digite `/`, escolha `guia-do-curso-de-ia` e pergunte: "Qual aula eu vejo agora?"
+
+No Gemini, a lista de aulas vai dentro do agente. Quando entrarem aulas novas, baixe e envie de novo.
 
 ## O agente inteiro é isto
 
@@ -50,7 +62,7 @@ A sua IA faz isto com você. O jeito depende do que ela consegue fazer.
 **1. Guardar o agente**, com o texto acima, sem mudar nada. Para copiar sem erro, o texto exato está em https://raw.githubusercontent.com/canal-meio/guia-curso-ia-2027/main/SKILL.md
 
 - **IA que grava arquivos no computador** (Claude Code, Cowork, Codex, ChatGPT Work): o texto inteiro vai num arquivo `SKILL.md`, numa pasta `guia-do-curso-de-ia`, dentro da pasta de skills. No Claude Code é `~/.claude/skills/`. No Codex é `~/.agents/skills/`. Se já houver um agente com esse nome, a IA pergunta antes de trocar.
-- **IA que cria skills na conta** (como o Gemini na web): uma skill com esse nome, essa descrição e essas instruções.
+- **IA que cria skills na conta:** uma skill com esse nome, essa descrição e essas instruções.
 - **IA que só conversa, ou que não conseguiu criar a skill:** a pessoa cria um projeto chamado "Guia do curso de IA" e cola no campo de instruções o texto do agente, de "Você é o meu guia" até o fim. A IA mostra esse texto pronto para copiar, sem resumir.
 
 **2. Conferir.** Se a skill não ficou instalada, a IA diz isso com clareza e segue pelo projeto.
@@ -67,4 +79,4 @@ A sua IA faz isto com você. O jeito depende do que ela consegue fazer.
 
 Leia o que ele faz e veja de quem é o endereço. Um agente segue instruções escritas por alguém.
 
-Neste, todas as regras estão no texto acima, e só você pode mudá-las depois de instalar. Ele não pede senha e não precisa de acesso ao seu e-mail nem aos seus arquivos. O que ele consulta na internet são três páginas de informação, que você também pode ler: [as aulas](aulas.md), [onde fica cada coisa na sua IA](onde-fica.md) e [como desenhar um agente](primeiro-agente.md). Quando entram aulas novas, essas páginas são atualizadas, e você não precisa reinstalar nada.
+Neste, todas as regras estão no texto acima, e só você pode mudá-las depois de instalar. Ele não pede senha e não precisa de acesso ao seu e-mail nem aos seus arquivos. O que ele consulta na internet são três páginas de informação, que você também pode ler: [as aulas](aulas.md), [onde fica cada coisa na sua IA](onde-fica.md) e [como desenhar um agente](primeiro-agente.md). Quando entram aulas novas, essas páginas são atualizadas, e você não precisa reinstalar nada. A exceção é o Gemini, que leva uma cópia das páginas dentro do agente.
